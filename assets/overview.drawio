@@ -1,0 +1,104 @@
+<mxfile host="65bd71144e">
+    <diagram id="L-HXzQ9Wyeo2JYDWJWu_" name="Page-1">
+        <mxGraphModel dx="798" dy="576" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-32" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=Times New Roman;" value="" vertex="1">
+                    <mxGeometry height="155" width="390" x="40" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-30" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontFamily=Times New Roman;" value="" vertex="1">
+                    <mxGeometry height="127.5" width="255.5" x="55" y="303.75" as="geometry"/>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=Times New Roman;" value="Spec" vertex="1">
+                    <mxGeometry height="20" width="60" x="40" y="215" as="geometry"/>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontFamily=Times New Roman;" value="Design" vertex="1">
+                    <mxGeometry height="20" width="157" x="100" y="215" as="geometry"/>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=Times New Roman;" value="Implementation" vertex="1">
+                    <mxGeometry height="20" width="157" x="257" y="215" as="geometry"/>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontFamily=Times New Roman;" value="" vertex="1">
+                    <mxGeometry height="20" width="16" x="414" y="215" as="geometry"/>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-40" edge="1" parent="1" source="uGzMT6_ucD-KEq7cFf34-12" style="edgeStyle=none;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;fontFamily=Times New Roman;fontSize=12;fontColor=default;labelBackgroundColor=none;rounded=0;curved=1;curveGeometry=1;startArrow=classic;startFill=1;" target="uGzMT6_ucD-KEq7cFf34-31">
+                    <mxGeometry relative="1" x="-0.0031" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="145" y="330"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#CC6600;strokeColor=none;fontColor=#FFFFFF;fontFamily=Times New Roman;" value="Agent" vertex="1">
+                    <mxGeometry height="30" width="90" x="85" y="360" as="geometry"/>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=Times New Roman;" value="" vertex="1">
+                    <mxGeometry height="20" width="16" x="430" y="215" as="geometry"/>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontFamily=Times New Roman;" value="" vertex="1">
+                    <mxGeometry height="20" width="16" x="446" y="215" as="geometry"/>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=Times New Roman;" value="" vertex="1">
+                    <mxGeometry height="20" width="16" x="462" y="215" as="geometry"/>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontFamily=Times New Roman;" value="" vertex="1">
+                    <mxGeometry height="20" width="16" x="478" y="215" as="geometry"/>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=Times New Roman;" value="" vertex="1">
+                    <mxGeometry height="20" width="16" x="494" y="215" as="geometry"/>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontFamily=Times New Roman;" value="" vertex="1">
+                    <mxGeometry height="20" width="16" x="510" y="215" as="geometry"/>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=Times New Roman;" value="Deliverable" vertex="1">
+                    <mxGeometry height="20" width="74" x="526" y="215" as="geometry"/>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="Iteration" vertex="1">
+                    <mxGeometry height="30" width="60" x="440" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=Times New Roman;" value="" vertex="1">
+                    <mxGeometry height="20" width="16" x="462" y="295" as="geometry"/>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontFamily=Times New Roman;" value="" vertex="1">
+                    <mxGeometry height="20" width="16" x="462" y="325" as="geometry"/>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontColor=#006600;fontFamily=Times New Roman;" value="Physical process" vertex="1">
+                    <mxGeometry height="30" width="100" x="492" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontColor=#994C00;fontFamily=Times New Roman;" value="Digital process" vertex="1">
+                    <mxGeometry height="30" width="100" x="492" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="Digital Environment" vertex="1">
+                    <mxGeometry height="30" width="60" x="195" y="330" as="geometry"/>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-42" edge="1" parent="1" source="uGzMT6_ucD-KEq7cFf34-33" style="edgeStyle=none;html=1;entryX=0.75;entryY=1;entryDx=0;entryDy=0;fontFamily=Times New Roman;fontSize=12;fontColor=default;labelBackgroundColor=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;rounded=0;curved=1;curveGeometry=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;" target="uGzMT6_ucD-KEq7cFf34-35">
+                    <mxGeometry relative="1" x="-0.0097" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="390" y="386.25"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-44" edge="1" parent="1" source="uGzMT6_ucD-KEq7cFf34-33" style="edgeStyle=none;html=1;entryX=0.75;entryY=1;entryDx=0;entryDy=0;fontFamily=Times New Roman;fontSize=12;fontColor=default;labelBackgroundColor=none;rounded=0;curved=1;curveGeometry=1;startArrow=classic;startFill=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="uGzMT6_ucD-KEq7cFf34-31">
+                    <mxGeometry relative="1" x="-0.026" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="240" y="386.25"/>
+                        </Array>
+                        <mxPoint x="265" y="380" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#FF9933;strokeColor=none;gradientColor=#4D9900;fontColor=#FFFFFF;gradientDirection=east;fontFamily=Times New Roman;" value="Engineer" vertex="1">
+                    <mxGeometry height="30" width="90" x="265.5" y="371.25" as="geometry"/>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="Physical Environment" vertex="1">
+                    <mxGeometry height="30" width="60" x="340" y="330" as="geometry"/>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-49" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;fontFamily=Times New Roman;" value="(a)" vertex="1">
+                    <mxGeometry height="30" width="60" x="290" y="244" as="geometry"/>
+                </mxCell>
+                <mxCell id="uGzMT6_ucD-KEq7cFf34-50" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;fontFamily=Times New Roman;" value="(b)" vertex="1">
+                    <mxGeometry height="30" width="60" x="290" y="445" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
